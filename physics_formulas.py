@@ -1,4 +1,4 @@
-print ('physics formulas')
+print("Physics Formulas")
 
 print("A. a = Δv / Δt")
 print("B. a = F / m")
@@ -17,4 +17,3 @@ formulas = {
 }
 
 print("You chose:", formulas[choice.upper()])
-
