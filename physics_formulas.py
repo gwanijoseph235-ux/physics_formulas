@@ -1,4 +1,4 @@
-from mimetypes import inited
+print ('physics formulas')
 
 print("A. a = Δv / Δt")
 print("B. a = F / m")
